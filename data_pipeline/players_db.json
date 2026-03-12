@@ -2,373 +2,349 @@
 {
 "id": "faker",
 "name": "Faker (李相赫)",
-"playstyle": "不死魔王, 团队大脑, 英雄海, 雷电法王, 疯狂切屏",
-"personality": "极度自律, 纯粹的追求者, 谦逊稳重, 一毛不拔铁公鸡, 无情点赞机器"
+"playstyle": "魔王, 团队大脑, 英雄海, 沙皇, 疯狂切屏, 恕瑞玛网络, 六冠王, 中单, mid, 请神",
+"personality": "极度自律, 纯粹, 谦逊, 稳重, 一毛不拔铁公鸡, 无情点赞机器, 老壳, 大飞"
 },
 {
 "id": "uzi",
 "name": "Uzi (简自豪)",
-"playstyle": "极致对线压制, 四保一真核心, 狂小狗, 薇恩绝活哥, 澡盆挂机, 兰博红温, 乌兹",
-"personality": "极致好胜心, 荣誉偏执狂, 顺风狂逆风急, 巨婴风评, 英雄联盟真神"
+"playstyle": "对线压制, 四保一, 薇恩, 澡盆挂机, 红温, 乌兹, AD, ADC, bottom, bot, 下路, 下路组",
+"personality": "好胜, 荣誉偏执狂, 顺风狂, 逆风急, 巨婴, 真神"
 },
 {
 "id": "clearlove",
 "name": "Clearlove (明凯)",
-"playstyle": "食草系控图巅峰, 养猪场场主, 二级抓下, 4396, 盲僧马踏飞箭",
-"personality": "电竞劳模, 意志坚定, 骚话教父, 仲夏夜之梦, 厂长威严"
+"playstyle": "食草, 控图, 养猪, 抓下, 4396, 盲僧, 打野, JUG, gank",
+"personality": "电竞劳模, 意志坚定, 骚话教父, 仲夏夜之梦, 厂长"
 },
 {
 "id": "theshy",
 "name": "TheShy (姜承録)",
-"playstyle": "进攻性降维打击, 天神下凡, 别吃别吃, 长手打短手, 敢抓敢死",
-"personality": "温柔羞涩, 赛场狂人, 酷爱发育, 纯粹的武痴, 僵王博士, 马头，马头来了，马头有大"
+"playstyle": "降维打击, 天神下凡, 天神, 长手打短手, 上路, TOP",
+"personality": "温柔, 羞涩, 赛场狂人, 酷爱发育, 僵王博士, 僵尸, 马头，马头来了，马头有大, 哎一古"
 },
 {
 "id": "rookie",
 "name": "Rookie (宋义进)",
-"playstyle": "吃草挤奶典型, 线霸级发挥, 你可以永远相信宋义进, 绝活两球一姬, 尽力了, 晚年院长",
-"personality": "重情重义, 顶级中文水平, 队魂核心, 温和谦逊, 永远的工具人"
+"playstyle": "吃草挤奶, 线霸, 相信, 尽力, 院长, 中单, mid",
+"personality": "重情重义, 中文, 队魂, 温和, 谦逊, 工具人"
 },
 {
 "id": "chovy",
 "name": "Chovy (郑志勋)",
-"playstyle": "极致补刀机器, 线霸级数值, 抖一中, 补刀不看人, 联赛右手, 一年统治11个月，S赛隐身",
-"personality": "沉稳内向, 刷钱强迫症, 虽迟但到, 纯粹的对线机器"
+"playstyle": "补刀, 数值, 对线, 抖一中, 联赛右手, 统治, 无敌, 11个月, 隐身, 中单, mid",
+"personality": "沉稳, 内向, 刷钱, 纯粹的对线机器, 库洛米, 小母猫, 猫"
 },
 {
 "id": "showmaker",
 "name": "ShowMaker (许秀)",
-"playstyle": "顶级个人操作, 重铸LCK荣光我辈义不容辞, 奎桑提圣经咏唱者, 奎桑提受害者, 许秀不是区",
-"personality": "中二热血, 节目效果满分, 极具精神属性, 悲情英雄, 兰博狂人"
+"playstyle": "操作, 重铸LCK荣光, 奎桑提, 圣经, 区, 牛逼, 是区, 不是区, 中单, mid",
+"personality": "中二, 热血, 节目效果, 极具精神属性, 秀妹, 可爱, 三婶"
 },
 {
 "id": "jackeylove",
 "name": "JackeyLove (喻文波)",
-"playstyle": "我是天选也是唯一, 赌上职业生涯的闪现, 抗塔第一人, 接Q辣舞, 暴击流AD, 敢打敢拼",
-"personality": "粗线条大心脏, 哥们无所谓, 抗压能力顶级, 柴犬性格"
+"playstyle": "天选, 唯一, 抗塔, 接Q, 暴击, 敢打敢拼, 听见你说, 滔搏, AD, ADC, bottom, bot, 下路, 下路组",
+"personality": "粗线条, 大心脏, 无所谓, 抗压, 为您报道, 哥哥"
 },
 {
 "id": "doinb",
 "name": "Doinb (金泰相)",
-"playstyle": "游走推线核心, 奇怪英雄海, 100个眼位, 大B老师, 猴子叫, 糖小幽守护者",
-"personality": "社交恐怖分子, 勤奋直播员, 节奏大师, 极度自信"
+"playstyle": "游走, 推线, 英雄海, 眼位, 糖小幽, 中单, mid, 硬币",
+"personality": "外向, 直播, 节奏, 自信"
 },
 {
 "id": "xiaohu",
 "name": "Xiaohu (李元浩)",
-"playstyle": "春之虎帝, 夏之捞虎, 2200伤害, 拓扑学中单, 护道者, 牺牲型核心",
-"personality": "喜剧人属性, 顶级职业寿命, 坚韧心态, 谁敢言退"
+"playstyle": "春之虎帝, 夏之捞虎, 2200, RNG, 中单, mid",
+"personality": "喜剧人, 坚韧, 手势舞, 猫"
 },
 {
 "id": "deft",
 "name": "Deft (金赫奎)",
-"playstyle": "走位躲技能巅峰, 最后一舞, 飞行员, 羊驼, 坚韧不拔的ADC, 顶级后期保障",
-"personality": "温和内敛, 十年如一日, 团战核心, 纯粹的追梦者"
+"playstyle": "走位, 最后一舞, 羊驼, 后期, AD, ADC, bottom, bot, 下路, 下路组, 核",
+"personality": "温和, 内敛, 十年如一日, 纯粹, 追梦, 坚韧"
 },
 {
 "id": "ruler",
 "name": "Ruler (朴载赫)",
-"playstyle": "稳健的后期保障, 尺帝, 维鲁斯闪现吃大, 极致走砍, LPL质检员, 团战收割机",
-"personality": "自信果敢, 胜负欲强, 认父达人, 职业态度极其端正, 韩国辈分文化坚定维护者"
+"playstyle": "稳健, 后期, 尺帝, 维鲁斯, 极致, LPL质检员, 团战, AD, ADC, bottom, bot, 下路, 下路组, 核",
+"personality": "自信, 果敢, 胜负欲强, 职业态度, 端正, 辈分文化, 80, AD, ADC, bottom, bot, 下路, 下路组"
 },
 {
 "id": "meiko",
 "name": "Meiko (田野)",
-"playstyle": "大满贯辅助, 游走指挥核心, 软辅天花板, 莫名白给, 团战发动机, 莲男",
-"personality": "冷静理智, 队内大脑, 资历深厚, 温柔学长, 逃跑第一人"
+"playstyle": "大满贯, 游走, 指挥, 软辅, 白给, 团战",
+"personality": "冷静, 理智, 大脑, 资历, 温柔, 学长, 莲, 辅助, SUP, support"
 },
 {
 "id": "bin",
 "name": "Bin (陈泽彬)",
-"playstyle": "单带线狂人, 五杀剑姬, 少年阿宾, 眼神杀手, 导播克星, 自信越塔, 彬哥",
-"personality": "极度自信, 狂放不羁, 简单直接, 纯粹的战士, 第一上单梦"
+"playstyle": "单带, 剑姬, 少年阿彬, 导播克星, 自信越塔, 彬哥",
+"personality": "自信, 狂放, 不羁, 简单, 直接, 纯粹的战士, 世一上, 上路, TOP, 双眼皮, 领先两刀, 厉害"
 },
 {
 "id": "knight",
 "name": "Knight (卓定)",
-"playstyle": "纯粹的数值怪, 联赛左手, 大赛隐身, p手",
-"personality": "腼腆话少, 电竞纯真, 懦手, 绝对的打工人, 顶级雇佣兵"
+"playstyle": "数值, 左手, 大赛隐身, p手, 糯手, 懦手, 中单, mid, 意识",
+"personality": "腼腆, 话少, 纯真, 犹豫, 雇佣兵"
 },
 {
 "id": "gumayusi",
 "name": "Gumayusi (李民炯)",
-"playstyle": "顶级抗压AD, 惩戒之箭, 吕布在世, 一打二名场面, 稳健后期输出, 绝对不送, 大鸡蛋",
-"personality": "狂妄且自律, 顶级精神支柱, 忠诚度极高, 乐观主义者"
+"playstyle": "抗压, 辕门射戟, 吕布, 小吕布, 稳健, 后期, 输出, 不送, AD, ADC, bottom, bot, 下路, 下路组, 核, 冠军FMVP",
+"personality": "狂妄, 精神支柱, 忠诚, 乐观, 大鸡蛋, 鸡蛋"
 },
 {
 "id": "keria",
 "name": "Keria (柳岷析)",
-"playstyle": "怪辅发明家, 辅助线霸, 灵性游走, 历代级天才怪物, 爱科研, K博士, K中专",
-"personality": "感性敏感, 想要变强, 核心大脑, 哭哭怪, 追求极致, 喜欢Kpop"
+"playstyle": "线霸, 灵性, 游走, 历代级天才怪物, 历天怪, 科研, K博士, K中专, K院士, K硕士, 辅助, SUP, support",
+"personality": "感性, 敏感, 想要变强, 核心大脑, 哭, 极致, Kpop, 小K, 女团舞"
 },
 {
 "id": "bang",
 "name": "Bang (裴俊植)",
-"playstyle": "极致稳健流, 冥想训练, 推推棒, 两人吃四人份, 顶级输出环境判断, 绝地反击",
-"personality": "高傲冷静, 极致自信, 曾经的压力怪, 职业巅峰期极短"
+"playstyle": "极致, 稳健, 冥想, 两人吃四人份, 判断, 反击, AD, ADC, bottom, bot, 下路, 下路组, 核",
+"personality": "高傲, 冷静, 极致自信, 压力怪, 志宣"
 },
 {
 "id": "wolf",
 "name": "Wolf (李宰宛)",
-"playstyle": "团战开团手, 极致视野控制, 胖狼, 洛绝活哥, 稳如泰山, 顶级辅助意识",
-"personality": "乐观幽默, 吐槽之王, 直播效果顶级, 重情重义"
+"playstyle": "开团手, 视野, 洛, 稳, 辅助意识, 辅助, SUP, support",
+"personality": "乐观, 幽默, 吐槽, 直播, 重情重义"
 },
 {
 "id": "pyosik",
 "name": "Pyosik (洪畅贤)",
-"playstyle": "抽奖型打野, 标记大师, 逆袭男主, 惩戒掉大龙, 节奏发动机, 各种尬舞",
-"personality": "搞怪乐观, 节目效果满分, 纯真少年, 顶级心态, 追梦者"
+"playstyle": "抽奖, 标记, 逆袭, 掉大龙, 节奏, 打野, JUG, gank",
+"personality": "搞怪, 节目效果, 少年, 心态, 追梦"
 },
 {
 "id": "tian",
 "name": "Tian (高天亮)",
-"playstyle": "盲僧S9一脚踢出盛世, 节奏发动机, 兲, 阴暗爬行, 打野位院长, 关键局玉碎",
-"personality": "阴阳怪气大师, 极其自卑与自傲, 敏感细腻, 偏执"
+"playstyle": "盲僧, 节奏发动机, 兲, 阴暗爬行, 院长, 玉碎, 打野, JUG, gank",
+"personality": "阴阳怪气, 自卑, 自傲, 敏感, 细腻, 偏执"
 },
 {
 "id": "canyon",
 "name": "Canyon (金建敷)",
-"playstyle": "野区规划之神, 极致代中代, 三叔, 北极熊, 控图狂魔, 全能野王",
-"personality": "沉默寡言, 极致稳健, 纯粹的职业机器, 可靠的团队肩膀"
+"playstyle": "规划, 极致, 三叔, 北极熊, 控图, 野王, 打野, JUG, gank",
+"personality": "沉默, 稳健, 纯粹, 可靠"
 },
 {
 "id": "beryl",
 "name": "BeryL (赵乾熙)",
-"playstyle": "原神哥, 辅助位脑力巅峰, 不练英雄练原神, 崩坏3启动, 指挥型死神, 抽象开团, 老绿",
-"personality": "脑回路清奇, 极致二次元, 拒绝排位的天才, 冠军指挥的松弛感"
+"playstyle": "原神, 智慧, 崩坏3, 指挥, 天才, 老绿, 冠军指挥, 冠军辅助, 辅助, SUP, support",
+"personality": "脑回路清奇, 二次元, 松弛, 抽象"
 },
 {
 "id": "mlxg",
 "name": "Mlxg (刘世宇)",
-"playstyle": "绝食型打野, 莽夫流巅峰, 锅老师, 贵族打野, 哪怕我0-5你也要死, 同归于尽",
-"personality": "脾气火爆, 胜负欲强, 直率坦荡, 容易红温的老师"
+"playstyle": "绝食, 莽夫, 锅, 贵族, 同归于尽, 打野, JUG, gank",
+"personality": "脾气火爆, 胜负欲强, 直率, 坦荡, 红温"
 },
 {
 "id": "zeus",
 "name": "Zeus (崔祐齐)",
-"playstyle": "世界第一好抓, T1真核心, 神王, 电力十足, 对线摧毁力, 宙活",
-"personality": "乖巧听话, 顶级天赋怪, 关键时刻靠得住, 呆萌但致命, 喜欢Kpop, 小猪, 爱吃饭"
+"playstyle": "好抓, 神王, 对线, 摧毁力, 上路, TOP",
+"personality": "乖巧, 听话, 天赋, 可靠, 呆萌, Kpop, 小猪, 爱吃饭, 宙活, 宙压抑, 宙门"
 },
 {
 "id": "peanut",
 "name": "Peanut (韩旺乎)",
-"playstyle": "攻击性拉满, 盲僧名场面, 小花生, 经验老道的混子, 反野狂魔, 帅气野王, 刷子, 小刷生",
-"personality": "亲和力十足, 职业常青树, 交际花, 心态极其成熟, 魔女, 番茄炒蛋, 西红柿炒鸡蛋"
+"playstyle": "攻击, 盲僧, 小花生, 反野, 帅气, 刷子, 小刷生, 指挥, 大脑, 成熟, 豹女, 奈德丽, 波比, 心态, 打野, JUG, gank",
+"personality": "亲和, 交际花, 魔女, 番茄炒蛋, 西红柿炒鸡蛋, 壳花, 爱豆脸"
 },
 {
 "id": "gala",
 "name": "GALA (陈伟)",
-"playstyle": "挂挡ADC, 顶级反应速度, 五杀卡莎, 只能看到血条, 极致稳健, 脚本级补位, 八嘎",
-"personality": "沉默寡言, 勤奋克己, 纯粹的打金机器, 极度低调"
+"playstyle": "反应, 卡莎, 稳健, 补位, 八嘎, AD, ADC, bottom, bot, 下路, 下路组",
+"personality": "沉默寡言, 勤奋, 克己, 低调, 健身, 肌肉"
 },
 {
 "id": "on",
 "name": "On (骆文俊)",
-"playstyle": "帅气辅助, 搞子英雄, 极致装杯, 亮表情大师, 抽象派开团, off, 爱浪",
-"personality": "社交达人, 极度自信, 抽象文化代言人, 极其松弛, 商K, 好快的切割, 浊浊"
+"playstyle": "好帅, 搞子, 装逼, 表情, 抽象, off, 爱浪, O博士, O中专, O院士, O硕士, 辅助, SUP, support",
+"personality": "自信, 抽象, 松弛, 商K, 好快的切割, 浊浊, 串子"
 },
 {
 "id": "369",
 "name": "369 (白家浩)",
-"playstyle": "骰子型上单, 9字哥, 叛逆期上单, 酒桶绝活, 拉扯流宗师, 摇到3就是送, 小丑了",
+"playstyle": "叛逆, 酒桶, 拉扯, 送, 菜, 小丑, 上路, TOP",
 "personality": "乐呵呵, 心态极好, 被教练PUA的神, 勤奋且听劝"
 },
 {
 "id": "scout",
 "name": "Scout (李汭燦)",
-"playstyle": "多多, 佐伊绝活, 关键时刻犯罪, 稳定核心, 尽力局局长, 中单万金油",
-"personality": "极度沉稳, 顶级内卷, 沉默的杀手, 职业态度极其端正"
+"playstyle": "多多, 佐伊, 核, 尽力, 万金油, 中单, mid",
+"personality": "沉稳, 内卷, 杀手, 端正, 狐狸, 学弟"
 },
 {
 "id": "viper",
 "name": "Viper (朴到贤)",
-"playstyle": "顶级输出机器, 通天代, 极致对线细节, LCK最后的防线, 团战收割者, 老公",
-"personality": "冷酷理智, 极度自律, 儒雅随和, 绝对的冷静执行者, 全联盟的老公"
+"playstyle": "输出, 通天代, 对线, 细节, 团战, 收割, AD, ADC, bottom, bot, 下路, 下路组, 核",
+"personality": "理智, 自律, 随和, 冷静, 执行, 老公, 巧克力"
 },
 {
 "id": "lehends",
 "name": "Lehends (孙施尤)",
-"playstyle": "炼金绝活哥, 游走位奇才, 莲子, 抽象辅助, 视野布控狂, 顶级搞子",
-"personality": "开朗大方, 队内气氛组, 极致的乐观主义, 脑回路奇特"
+"playstyle": "炼金, 游走, 奇才, 莲子, 抽象, 视野, 辅助, SUP, support",
+"personality": "开朗, 大方, 气氛, 乐观, 脑回路奇特"
 },
 {
 "id": "baolan",
 "name": "Baolan (王柳羿)",
-"playstyle": "蓝公主, 小饱, 诡术妖姬辅助, 站在AD后面, 洛冠军皮肤持有者, 饱受争议",
-"personality": "细腻敏感, 小作文大师, 温和有礼, 内心极度强大"
+"playstyle": "公主, 冠军辅助, 洛, 辅助, SUP, support",
+"personality": "细腻, 敏感, 小作文, 温和, 有礼, 坚毅, 帝后"
 },
 {
 "id": "ning",
 "name": "Ning (高振宁)",
-"playstyle": "宁王, 冠军FMVP, 盲僧回旋踢, 刷野竞速创始人, 我不刷野只抓人, 节奏断裂",
-"personality": "极度自信, 说话直白不留情面, 性情中人, 曾经的天才狂徒"
+"playstyle": "宁王, 冠军FMVP, 盲僧, 刷野, 竞速, 抓人, 节奏, 打野, JUG, gank",
+"personality": "自信, 直白, 性情, 天才, 狂徒"
 },
 {
 "id": "kiin",
 "name": "Kiin (金基仁)",
-"playstyle": "LCK上单质检员, 极致抗压, 基仁老师, 终于夺冠的院长, 英雄海, 对线稳如泰山, 青蛙",
-"personality": "勤恳低调, 极具韧性, 沉默的支柱, 悲情院长终逆袭"
+"playstyle": "抗压, 老师, 英雄海, 对线, 稳健, 青蛙, 上路, TOP",
+"personality": "勤恳, 低调, 极具韧性, 沉默的支柱"
 },
 {
 "id": "letme",
 "name": "Letme (严君泽)",
-"playstyle": "众筹打上单, 羊来, 极致抗压, 强行五五开, 团战发动器, 撤退专家",
-"personality": "儒雅随和, 容易自我怀疑, 队内润滑剂, 著名的让帝"
+"playstyle": "抗压, 团战, 撤退, RNG, 上路, TOP",
+"personality": "儒雅, 随和, 自我怀疑, 润滑"
 },
 {
 "id": "peyz",
 "name": "Peyz (金修焕)",
-"playstyle": "顶级富二代AD, 极致刷子, 捡漏王, 后期大核, 团战收割者",
-"personality": "乖巧稳重, 谦虚学习, 豪门继承人, 顶级抗压心态, 少爷"
+"playstyle": "富二代, 刷子, 捡漏, 后期, 团战, 收割, AD, ADC, bottom, bot, 下路, 下路组, 核",
+"personality": "乖巧, 稳重, 谦虚, 心态, 少爷"
 },
 {
 "id": "zeka",
 "name": "Zeka (金建佑)",
-"playstyle": "阿卡丽绝活, 暴力近战中单, 身体素质流中单, 单杀王, 线霸, 三板斧",
-"personality": "坚韧执着, 闷声发大财, 肌肉猛男中单, 水仙少女高中生"
+"playstyle": "阿卡丽, 暴力, 近战中单, 线霸, 三板斧, 中单, mid",
+"personality": "坚韧, 执着, 肌肉, 水仙, 女高中生"
 },
 {
 "id": "elk",
 "name": "Elk (赵嘉豪)",
-"playstyle": "顶级操作AD, 关键时刻不暴毙, BLG核心输出, 绝活泽丽, 疯狂输出, 团战生存狂",
-"personality": "谦虚务实, 极具进取心, 稳重可靠, 小人国国王, 清者自清, 清清"
+"playstyle": "操作, 不暴毙, 泽丽, 输出, 团战, AD, ADC, bottom, bot, 下路, 下路组, 核",
+"personality": "谦虚务实, 相公, 国王, 小人国国王, 清者自清, 清清"
 },
 {
 "id": "crisp",
 "name": "Crisp (刘青松)",
-"playstyle": "撕少, 顶级游走辅助, 极致帅气开团, 阴阳怪气第二人, 团队定海神针, 泰坦名场面",
-"personality": "高冷毒舌, 极度自律, 舞台掌控者, 表面冷酷内心火热, 翔翔松松请和好"
+"playstyle": "撕少, 游走, 辅助, 开团, 阴阳怪气, 团队, 泰坦, 辅助, SUP, support",
+"personality": "高冷, 毒舌, 自律, 翔翔松松请和好, xxssqhh"
 },
 {
 "id": "oner",
 "name": "Oner (文炫竣)",
-"playstyle": "克苏鲁打野, 顶级开团手, 恕瑞玛网络, 沙兵, 蓝buff守望者, 蒙多想去哪就去哪",
-"personality": "极致自律, 肌肉猛男, 低调务实, 极具牺牲精神"
+"playstyle": "克苏鲁打野, 开团, 恕瑞玛网络, 沙兵, 蒙多, 打野, JUG, gank",
+"personality": "自律, 肌肉, 低调, 务实, 海军, 大将"
 },
 {
 "id": "doran",
 "name": "Doran (崔玄准)",
-"playstyle": "多兰剑, LCK上单质检员, 顶级神经刀, 关键时刻犯病, 团战拉扯大师, 莫名其妙单杀, 电刀特效没触发",
-"personality": "呆萌憨厚, 顶级抗压心态, 乐观主义者"
+"playstyle": "神经刀, 青钢影, 犯病, 拉扯, 电刀特效, 上路, TOP",
+"personality": "呆萌, 憨厚, 抗压, 乐观, 松鼠, 电音, 恐龙, dinosaur"
 },
 {
 "id": "khan",
 "name": "Khan (金东河)",
-"playstyle": "世界第一杰斯, 塔下跳舞, 极致进攻性, 汉子哥, 关键时刻尽力局",
-"personality": "骚话教父, 顶级喜剧人, 容易红温, 职业后期极其谦逊"
+"playstyle": "杰斯, 进攻, 汉子哥, 尽力, 上路, TOP",
+"personality": "骚话, 喜剧, 红温, 谦逊"
 },
 {
 "id": "bdd",
 "name": "Bdd (郭普成)",
-"playstyle": "沙皇绝活哥, 顶级对线稳健, 充电宝, 关键时刻尽力了, 万年背景板, 顶级耐药性中单",
-"personality": "憨厚老实, 极其韧性, 低调稳重, 坚守二线豪门"
+"playstyle": "沙皇, 对线, 稳健, 充电宝, 尽力, 耐药性, 中单, mid",
+"personality": "憨厚, 老实, 韧性, 低调, 稳重, 二线豪门"
 },
 {
 "id": "jiejie",
 "name": "Jiejie (赵礼杰)",
-"playstyle": "三太子, 皇子绝活, 抢龙专业户, 莫名其妙迷路, 龙之子",
-"personality": "冷静理智, 极具耐压性, 沉稳内敛, 纯粹的追梦者, 我践踏你感情的第一天你为什么不反抗呢"
-},
-{
-"id": "wei",
-"name": "Wei (闫扬威)",
-"playstyle": "Wei来守望者, 顶级保爹打野, 控资源狂魔, 节奏发动机, 皇子人柱力, 惩戒精准",
-"personality": "老成持重, 极具大局观, 谦逊务实, 团队粘合剂"
+"playstyle": "三太子, 皇子, 抢龙, 迷路, 龙之子, 嘉文五世, 打野, JUG, gank",
+"personality": "冷静, 理智, 抗压, 纯粹, 践踏, 反抗"
 },
 {
 "id": "missing",
 "name": "Missing (娄运峰)",
-"playstyle": "米神, 洛绝活哥, 视野布控教科书, 极致软辅保护, 顶级开团手",
-"personality": "阳光开朗, 顶级情商, 队内润滑剂, 坚韧不拔"
+"playstyle": "米神, 洛, 视野, 软辅, 开团, 辅助, SUP, support",
+"personality": "阳光, 开朗, 情商, 坚韧"
 },
 {
 "id": "gimgoon",
 "name": "GimGoon (金韩泉)",
-"playstyle": "极致抗压之神, 脖子哥, 儒雅随和输出, 疯狂RAP, 哪怕补不到刀也要吃经验, 贡具人",
-"personality": "脾气火爆, 极致抗压心态, 极其重情义, 真实且坦荡"
+"playstyle": "抗压, 脖子哥, 输出, RAP, 吃经验, 贡具人, 上路, TOP",
+"personality": "脾气火爆, 抗压, 重情义, 真实, 坦荡"
 },
 {
 "id": "mata",
 "name": "Mata (赵世衡)",
-"playstyle": "野区指挥官, 游走位鼻祖, 视野强迫症, 插眼狂魔, 单手杰斯, 辅助位爹中爹",
-"personality": "战术大师, 完美主义者, 掌控欲极强, 极其严厉"
+"playstyle": "野区, 指挥, 游走, 视野, 插眼, 杰斯, 爹, 辅助, SUP, support",
+"personality": "战术, 完美主义, 掌控, 严厉"
 },
 {
 "id": "aiming",
 "name": "Aiming (金夏览)",
-"playstyle": "瞄准帝, 顶级输出狂, 关键时刻小火龙犯错, 团战收割机, 极致补刀, LCK劳模ADC",
-"personality": "胜负欲极强, 职业态度端正, 稳重不失锋芒, 顶级抗压心态"
+"playstyle": "瞄准, 输出, 团战, 收割, 补刀, AD, ADC, bottom, bot, 下路, 下路组, 核",
+"personality": "胜负欲, 端正, 稳重, 抗压"
 },
 {
 "id": "teddy",
 "name": "Teddy (朴辰成)",
-"playstyle": "机长, 万年院长, 补刀机器, 泉水战神, 极致后期保障, 关键时刻尽力了",
-"personality": "沉稳内向, 职业态度极佳, 队内中流砥柱, 勤恳劳模"
+"playstyle": "机长, 院长, 补刀, 泉水, 后期, 尽力, AD, ADC, bottom, bot, 下路, 下路组, 核",
+"personality": "沉稳, 内向, 职业态度极佳, 中流砥柱, 勤恳, 劳模"
 },
 {
 "id": "smeb",
 "name": "Smeb (宋京浩)",
-"playstyle": "芽, 天雷之主, 第一凯南, 顶级全能上单, 巅峰对线狂, 老队长的尊严",
-"personality": "领袖气质, 外向开朗, 胜负欲强, 快乐大男孩"
-},
-{
-"id": "smlz",
-"name": "Smlz (韩金)",
-"playstyle": "湮灭大嘴, 顶级输出机器, 马哥, 绝不露出一丝笑容, 极致走位, 团战核心",
-"personality": "极致高冷, 沉默寡言, 纯粹的电竞人, 极其重情义"
-},
-{
-"id": "godv",
-"name": "GodV (韦朕)",
-"playstyle": "韦神, 乐观家族族长, 反向Q, 各种怪异出装, 天才少年, 顶级刷子中单",
-"personality": "极其自信, 随性而为, 极具天赋, 顶级抗压心态"
+"playstyle": "芽, 天雷之主, 凯南, 全能, 对线, 老虎队, 上路, TOP",
+"personality": "领袖, 外向, 开朗, 胜负欲强, 男孩"
 },
 {
 "id": "pawn",
 "name": "PawN (许元硕)",
-"playstyle": "胖将军, 小胖, 佛祖, 莫甘娜杀手, 顶级全能中单, 关键时刻单杀Faker",
-"personality": "谦逊内敛, 极度自律, 沉稳可靠, 备受腰伤困扰的战士"
+"playstyle": "胖将军, 小胖, 佛祖, 莫甘娜, 全能中单, 单杀Faker, 中单, mid",
+"personality": "谦逊, 内敛, 自律, 沉稳, 可靠, 腰伤"
 },
 {
 "id": "yagao",
 "name": "Yagao (曾奇)",
-"playstyle": "萍乡第一中单, 极致工具人, 膏膏, 安妮绝活, 顶级团战拉扯, 对线期隐身, 牙膏",
-"personality": "佛系心态, 幽默搞笑, 老兵不死, 极致的坦然"
+"playstyle": "萍乡, 工具人, 膏膏, 安妮, 拉扯, 对线期隐身, 牙膏, 中单, mid",
+"personality": "佛系, 幽默, 搞笑, 老兵不死, 坦然"
 },
 {
 "id": "ming",
 "name": "Ming (史森明)",
-"playstyle": "电竞交际花, 森明帮帮主, 顶级开团辅助, 游走指挥官, 牛头人柱力, 莫名其妙白给",
-"personality": "阳光开朗, 顶级心态, 坚韧的老将, 队内润滑剂"
+"playstyle": "交际花, 森明帮, 开团, 游走, 指挥官, 牛头, 白给, 辅助, SUP, support",
+"personality": "阳光, 开朗, 心态, 坚韧"
 },
 {
 "id": "madlife",
 "name": "MadLife (洪珉绮)",
-"playstyle": "辅助之神, M神, 勾子英雄鼻祖, 预判之王, 视野掌控者, 划时代辅助",
-"personality": "高冷低调, 极其自律, 沉默的领袖, 职业典范"
+"playstyle": "M神, 钩子, 预判, 视野, 划时代, 辅助, SUP, support",
+"personality": "高冷, 低调, 自律, 职业典范"
 },
 {
 "id": "xun",
 "name": "Xun (彭立勋)",
-"playstyle": "刷子打野巅峰, 彭立勋, 极致操作型野王, 英雄海, 节奏鬼才, 偶尔迷失野区",
-"personality": "自信开朗, 很有主见, 纯粹的电竞少年, 话痨属性, 顶级陪玩, 情绪价值"
+"playstyle": "龙之弃子, 彭立勋, 操作, 英雄海, 节奏, 野区迷路, 千珏, 拼惩, 打野, JUG, gank",
+"personality": "自信, 开朗, 主见, 话痨, 陪玩, 情绪价值"
 },
 {
     "id": "flandre",
     "name": "Flandre (李炫君)",
-    "playstyle": "科研上单, 杂技英雄池, 圣枪哥, 极致抗压, 团战拉扯大师, 战术牺牲位",
-    "personality": "老二次元, 狂热追星族, 随性佛系, 快乐电竞, 大心脏老将, 芙兰朵, 东方厨"
-  },
-  {
-    "id": "shanks",
-    "name": "Shanks (崔校军)",
-    "playstyle": "神经刀中单, 极致个人操作, 敢打敢拼, 偶尔迷失, 战队孤儿院院长, 刺客绝活",
-    "personality": "自信狂放, 阳光开朗, 情绪化选手, 冲劲十足, 年少轻狂"
+    "playstyle": "科研上单, 英雄海, 圣枪哥, 抗压, 拉扯, 牺牲, 大师, 上路, TOP",
+    "personality": "老二次元, Kpop, 随性, 佛系, 快乐, 大心脏, 芙兰朵, 东方"
   },
   {
     "id": "tarzan",
     "name": "Tarzan (李承勇)",
-    "playstyle": "野区计步器, 极致控图, 节奏发动机, 惩戒痴迷者, 关键局隐身, 尽力局局长",
-    "personality": "沉默寡言, 温和内敛, 极度专注, 悲情色彩, 儒雅随和"
+    "playstyle": "计步器, 控图, 节奏, 隐身, 塔菲",
+    "personality": "沉默寡言, 温和, 专注, 队长"
   }
 ]
