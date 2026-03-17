@@ -2,15 +2,15 @@
 @import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;600;700&display=swap");
 
 @theme {
-  --color-night: #0b0f14;
-  --color-ember: #ffb347;
-  --color-azur: #6fd3ff;
-  --color-steel: #1b2430;
-  --color-ash: #9aa4b2;
+  --color-night: #0a1228;
+  --color-ember: #d8b46a; /* 金色点缀 */
+  --color-azur: #5aa7ff;  /* 蓝色辅助 */
+  --color-steel: #101c3a; /* 深蓝卡片 */
+  --color-ash: #b8c3d9;
 
-  --background-image-match-gradient: radial-gradient(1200px circle at 15% 10%, rgba(111,211,255,0.2), transparent 55%),
-    radial-gradient(900px circle at 85% 0%, rgba(255,179,71,0.18), transparent 40%),
-    linear-gradient(160deg, #0b0f14 0%, #0a0c11 55%, #0c1118 100%);
+  --background-image-match-gradient: radial-gradient(1200px circle at 12% 8%, rgba(96,164,255,0.22), transparent 55%),
+  radial-gradient(900px circle at 90% 0%, rgba(180,210,255,0.18), transparent 45%),
+  linear-gradient(160deg, #0b1a3a 0%, #142a55 55%, #1c3a73 100%);
 }
 
 body {
