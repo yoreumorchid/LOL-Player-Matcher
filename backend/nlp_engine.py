@@ -82,6 +82,8 @@ class MatchEngine:
             results.append({
                 "id": player['id'],
                 "name": player['name'],
+                "photo": player.get("photo") or f"/players/{player['id']}.jpg",
+                "intro": player.get("intro", ""),
                 "total_score": round(total_score, 1),
                 "hit_tags": hit_tags,
                 "analysis": {

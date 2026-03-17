@@ -1,0 +1,19 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Zen+Kaku+Gothic+New:wght@400;600;700&display=swap");
+
+@theme {
+  --color-night: #0b0f14;
+  --color-ember: #ffb347;
+  --color-azur: #6fd3ff;
+  --color-steel: #1b2430;
+  --color-ash: #9aa4b2;
+
+  --background-image-match-gradient: radial-gradient(1200px circle at 15% 10%, rgba(111,211,255,0.2), transparent 55%),
+    radial-gradient(900px circle at 85% 0%, rgba(255,179,71,0.18), transparent 40%),
+    linear-gradient(160deg, #0b0f14 0%, #0a0c11 55%, #0c1118 100%);
+}
+
+body {
+  font-family: "Zen Kaku Gothic New", "PingFang SC", "Microsoft YaHei", sans-serif;
+  @apply bg-night text-white overflow-x-hidden m-0;
+}
