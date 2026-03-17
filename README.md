@@ -10,7 +10,7 @@
 - LLM score fusion
 - Card-style frontend display
 
-## 技术栈
+## Tech Stack
 - Frontend：`Vue 3` + `Vite` + `Tailwind`
 - Backend：`FastAPI` + `SentenceTransformer`
 - LLM：Deepseek
