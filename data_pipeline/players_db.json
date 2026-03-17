@@ -1,0 +1,243 @@
+﻿   [
+      {
+        "id": "faker",
+        "name": "Faker (李相赫)",
+        "playstyle": "魔王, 沙皇, 中单, 请神, 英雄海, 六冠王, mid, 团队大脑, 疯狂切屏, 恕瑞玛网络",
+        "personality": "纯粹, 谦逊, 稳重, 老壳, 机器, 大飞, 极度自律, 铁公鸡"
+      },
+      {
+        "id": "uzi",
+        "name": "Uzi (简自豪)",
+        "playstyle": "薇恩, 红温, 乌兹, AD, 下路, 四保一, ADC, bot, 下路组, 对线压制, 澡盆挂机, bottom",
+        "personality": "好胜, 巨婴, 真神, 荣誉, 偏执, 顺风狂, 逆风急"
+      },
+      {
+        "id": "theshy",
+        "name": "TheShy (姜承録)",
+        "playstyle": "天神, 上路, TOP, 降维打击, 天神下凡, 长手打短手",
+        "personality": "温柔, 羞涩, 僵尸, 哎一古, 赛场狂人, 酷爱发育, 僵王博士, 马头，马头来了，马头有大"
+      },
+      {
+        "id": "rookie",
+        "name": "Rookie (宋义进)",
+        "playstyle": "线霸, 相信, 尽力, 院长, 中单, mid, 吃草挤奶",
+        "personality": "中文, 队魂, 温和, 谦逊, 肉鸡, 院长, 工具人, 重情重义"
+      },
+      {
+        "id": "chovy",
+        "name": "Chovy (郑志勋)",
+        "playstyle": "补刀, 数值, 对线, 统治, 无敌, 隐身, 右手, 中单, 抖一中, 格里芬, GRF, mid, 8884884, 8884",
+        "personality": "猫, 超威, 沉稳, 内向, 刷钱, 库洛米, 小母猫, 猫压抑"
+      },
+      {
+        "id": "showmaker",
+        "name": "ShowMaker (许秀)",
+        "playstyle": "区, 操作, 圣经, 牛逼, 是区, 中单, 奎桑提, 不是区, mid, 重铸LCK荣光",
+        "personality": "中二, 热血, 秀妹, 可爱, 三婶, 节目效果, 极具精神属性"
+      },
+      {
+        "id": "jackeylove",
+        "name": "JackeyLove (喻文波)",
+        "playstyle": "天选, 唯一, 抗塔, 参团, 接Q, 暴击, 滔搏, 净化, 击飞, AD, 下路, ADC, bot, 下路组, 敢打敢拼, 听见你说, bottom",
+        "personality": "抗压, 哥哥, 越南, 水, 越南, 腐乳, 粗线条, 大心脏, 无所谓, 为您报道, 百分百参团"
+      },
+      {
+        "id": "xiaohu",
+        "name": "Xiaohu (李元浩)",
+        "playstyle": "销户, 中单, RNG, mid, 虎大将军, 虎哀帝, 春之虎帝, 夏之捞虎, 2200",
+        "personality": "猫, 虎, 坚韧, 胎虎, 喜剧人, 手势舞"
+      },
+      {
+        "id": "deft",
+        "name": "Deft (金赫奎)",
+        "playstyle": "核, 驼, 戴, 走位, 羊驼, 魅魔, 后期, AD, 下路, ADC, bot, 下路组, 最后一舞, bottom",
+        "personality": "温和, 内敛, 纯粹, 追梦, 坚韧, 十年如一日"
+      },
+      {
+        "id": "ruler",
+        "name": "Ruler (朴载赫)",
+        "playstyle": "核, 稳健, 后期, 尺帝, 极致, 团战, AD, 下路, ADC, bot, 下路组, bottom",
+        "personality": "自信, 果敢, 端正, 80, 胜负欲, 职业态度, 辈分文化"
+      },
+      {
+        "id": "meiko",
+        "name": "Meiko (田野)",
+        "playstyle": "游走, 指挥, 软辅, 白给, 辅助, 团战, 大满贯, SUP, support",
+        "personality": "莲, 冷静, 理智, 大脑, 资历, 温柔, 学长"
+      },
+      {
+        "id": "bin",
+        "name": "Bin (陈泽彬)",
+        "playstyle": "单带, 剑姬, 彬哥, 少年阿彬, 导播克星, 自信越塔",
+        "personality": "自信, 太阳, 狂放, 不羁, 简单, 还行, 直接, 上路, 厉害, 世一上, TOP, 双眼皮, 领先两刀, 纯粹的战士"
+      },
+      {
+        "id": "knight",
+        "name": "Knight (卓定)",
+        "playstyle": "数值, 左手, p手, 糯手, 懦手, 胎手, 中单, 意识, mid, 大赛隐身",
+        "personality": "腼腆, 话少, 纯真, 犹豫, 雇佣兵"
+      },
+      {
+        "id": "gumayusi",
+        "name": "Gumayusi (李玟炯)",
+        "playstyle": "核, 抗压, 吕布, 稳健, 后期, 输出, 不送, AD, 下路, 小吕布, ADC, bot, 下路组, 辕门射戟, bottom, 冠军FMVP",
+        "personality": "狂妄, 忠诚, 乐观, 鸡蛋, 大鸡蛋, 精神支柱"
+      },
+      {
+        "id": "keria",
+        "name": "Keria (柳岷析)",
+        "playstyle": "线霸, 灵性, 游走, 科研, 辅助, 博士, 中专, 院士, 硕士, 历天怪, K博士, K中专, K院士, K硕士, SUP, 历代级天才怪物, support",
+        "personality": "哭, 感性, 敏感, 极致, 小K, 女团舞, 想要变强, 核心大脑, Kpop"
+      },
+      {
+        "id": "tian",
+        "name": "Tian (高天亮)",
+        "playstyle": "兲, 盲僧, 院长, 玉碎, 打野, JUG, 阴暗爬行, gank, 节奏发动机",
+        "personality": "自卑, 自傲, 敏感, 细腻, 偏执, 阴阳怪气"
+      },
+      {
+        "id": "canyon",
+        "name": "Canyon (金建敷)",
+        "playstyle": "规划, 极致, 三叔, 控图, 野王, 打野, 北极熊, JUG, gank",
+        "personality": "沉默, 稳健, 纯粹, 可靠"
+      },
+      {
+        "id": "beryl",
+        "name": "BeryL (赵乾熙)",
+        "playstyle": "原神, 智慧, 指挥, 天才, 老绿, 辅助, 崩坏3, SUP, 冠军指挥, 冠军辅助, support",
+        "personality": "松弛, 抽象, 二次元, 脑回路清奇"
+      },
+      {
+        "id": "zeus",
+        "name": "Zeus (崔祐齐)",
+        "playstyle": "好抓, 神王, 对线, 上路, 摧毁力, TOP",
+        "personality": "宙活, 宙门, 乖巧, 听话, 天赋, 可靠, 呆萌, 小猪, 宙活, 宙门, 爱吃饭, 宙压抑, Kpop"
+      },
+      {
+        "id": "peanut",
+        "name": "Peanut (韩旺乎)",
+        "playstyle": "刷, 攻击, 盲僧, 反野, 帅气, 刷子, 指挥, 大脑, 成熟, 豹女, 波比, 心态, 打野, 小花生, 小刷生, 奈德丽, JUG, gank",
+        "personality": "亲和, 魔女, 壳花, 交际花, 爱豆脸, 番茄炒蛋, 西红柿炒鸡蛋"
+      },
+      {
+        "id": "gala",
+        "name": "GALA (陈伟)",
+        "playstyle": "反应, 卡莎, 稳健, 补位, 八嘎, AD, 下路, ADC, bot, 下路组, bottom",
+        "personality": "勤奋, 克己, 低调, 健身, 肌肉, 沉默寡言"
+      },
+      {
+        "id": "on",
+        "name": "On (骆文俊)",
+        "playstyle": "好帅, 搞子, 装逼, 表情, 抽象, 爱浪, 辅助, 博士, 中专, 院士, 硕士, off, O博士, O中专, O院士, O硕士, 卡蜜尔, SUP, support",
+        "personality": "自信, 抽象, 松弛, 商K, 浊浊, 串子, 好快的切割"
+      },
+      {
+        "id": "scout",
+        "name": "Scout (李汭燦)",
+        "playstyle": "核, 多多, 佐伊, 尽力, 中单, 万金油, mid",
+        "personality": "沉稳, 内卷, 杀手, 端正, 狐狸, 学弟"
+      },
+      {
+        "id": "viper",
+        "name": "Viper (朴到贤)",
+        "playstyle": "核, 馍, 公, 输出, 对线, 细节, 团战, 收割, AD, 下路, 通天代, ADC, bot, 下路组, bottom",
+        "personality": "理智, 自律, 随和, 冷静, 执行, 老公, 巧克力"
+      },
+      {
+        "id": "lehends",
+        "name": "Lehends (孙施尤)",
+        "playstyle": "炼金, 游走, 奇才, 莲子, 抽象, 视野, 辅助, SUP, support",
+        "personality": "开朗, 大方, 气氛, 乐观, 脑回路奇特"
+      },
+      {
+        "id": "baolan",
+        "name": "Baolan (王柳羿)",
+        "playstyle": "洛, 公主, 辅助, SUP, 冠军辅助, support",
+        "personality": "细腻, 敏感, 温和, 有礼, 坚毅, 帝后, 小作文"
+      },
+      {
+        "id": "kiin",
+        "name": "Kiin (金基仁)",
+        "playstyle": "抗压, 老师, 对线, 稳健, 青蛙, 上路, 英雄海, TOP",
+        "personality": "勤恳, 低调, 极具韧性, 沉默的支柱"
+      },
+      {
+        "id": "peyz",
+        "name": "Peyz (金修焕)",
+        "playstyle": "核, 刷子, 捡漏, 后期, 团战, 收割, AD, 下路, 富二代, ADC, bot, 下路组, bottom",
+        "personality": "乖巧, 稳重, 谦虚, 心态, 少爷"
+      },
+      {
+        "id": "zeka",
+        "name": "Zeka (金建佑)",
+        "playstyle": "暴力, 线霸, 中单, 阿卡丽, 三板斧, mid, 近战中单",
+        "personality": "坚韧, 执着, 肌肉, 水仙, 女高中生"
+      },
+      {
+        "id": "elk",
+        "name": "Elk (赵嘉豪)",
+        "playstyle": "核, 操作, 泽丽, 输出, 团战, AD, 下路, 不暴毙, ADC, bot, 下路组, bottom",
+        "personality": "小人, 相公, 国王, 清清, 谦虚务实, 清者自清, 小人国国王"
+      },
+      {
+        "id": "crisp",
+        "name": "Crisp (刘青松)",
+        "playstyle": "撕少, 游走, 辅助, 开团, 团队, 泰坦, 辅助, SUP, 阴阳怪气, support",
+        "personality": "松松, 高冷, 毒舌, 自律, 翔翔松松, 翔翔松松请和好, xxssqhh"
+      },
+      {
+        "id": "oner",
+        "name": "Oner (文炫竣)",
+        "playstyle": "开团, 沙兵, 蒙多, 打野, JUG, gank, 克苏鲁, 恕瑞玛网络",
+        "personality": "文二, 自律, 肌肉, 低调, 务实, 海军, 大将"
+      },
+      {
+        "id": "doran",
+        "name": "Doran (崔玄准)",
+        "playstyle": "犯病, 拉扯, 上路, 神经刀, 青钢影, TOP, 电刀特效",
+        "personality": "呆萌, 憨厚, 抗压, 乐观, 松鼠, 电音, 恐龙, dinosaur"
+      },
+      {
+        "id": "bdd",
+        "name": "Bdd (郭普成)",
+        "playstyle": "沙皇, 对线, 稳健, 尽力, 中单, 充电宝, 耐药性, mid",
+        "personality": "憨厚, 老实, 韧性, 低调, 稳重, 二线豪门"
+      },
+      {
+        "id": "jiejie",
+        "name": "Jiejie (赵礼杰)",
+        "playstyle": "皇子, 抢龙, 迷路, 打野, 三太子, 龙之子, JUG, 嘉文五世, gank",
+        "personality": "冷静, 理智, 抗压, 纯粹, 践踏, 反抗"
+      },
+      {
+        "id": "xun",
+        "name": "Xun (彭立勋)",
+        "playstyle": "操作, 节奏, 千珏, 拼惩, 打野, 彭立勋, 英雄海, JUG, 龙之弃子, 野区迷路, gank",
+        "personality": "自信, 开朗, 主见, 话痨, 陪玩, 情绪价值"
+      },
+      {
+        "id": "flandre",
+        "name": "Flandre (李炫君)",
+        "playstyle": "抗压, 拉扯, 牺牲, 大师, 上路, 英雄海, 圣枪哥, 芙兰朵, TOP, 科研上单",
+        "personality": "随性, 佛系, 快乐, 东方, 大心脏, 芙兰朵, 老二次元, Kpop"
+      },
+      {
+        "id": "tarzan",
+        "name": "Tarzan (李承勇)",
+        "playstyle": "控图, 节奏, 隐身, 塔菲, 计步器",
+        "personality": "塔赞, 牢赞, 甘肃, 温和, 专注, 队长, 格里芬, 沉默寡言, 精忠报国"
+      },
+      {
+        "id": "kanavi",
+        "name": "Kanavi (徐进赫)",
+        "playstyle": "F6, 野核, 节奏, 控图, 打野, JUG, JDG, 进攻型, gank",
+        "personality": "看片, 床垫, 冷静, 核心, 沉默, 严谨, 看神, 职业, 胜负欲强, 看看尺尺, 看看尺尺请和好, kkccqhh"
+      },
+      {
+        "id": "rascal",
+        "name": "Rascal (金光熙)",
+        "playstyle": "单杀, 哥, 上路, 稳健, 抗压, 单带, 英雄海, TOP, 压制力",
+        "personality": "哥, 资历, 严厉, 责任感, 眼神, 坚定, 辈分文化, 团队支柱"
+      }
+    ]
+  
